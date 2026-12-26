@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Keep the access token in a Secure, HttpOnly cookie; never localStorage.
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3000/',
+  baseURL: import.meta.env.VITE_API_URL || 'https://monster-engry-drink.onrender.com/',
   withCredentials: true,
   headers: { 'Content-Type': 'application/json' },
   timeout: 12000,
