@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const productapi = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:3000/auth",
+  baseURL: import.meta.env.VITE_API_URL || "https://monster-engry-drink.onrender.com/auth",
 });
 
 export const productApi = {
