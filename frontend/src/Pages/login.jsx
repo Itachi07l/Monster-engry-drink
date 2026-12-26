@@ -4,7 +4,7 @@ import { ArrowUpRight, Eye, EyeOff, Zap, ShieldCheck, LockKeyhole, LoaderCircle,
 import { auth } from './api';
 import FuzzyText from '../components/FuzzyText';
 import { useNavigate } from 'react-router-dom';
-import '../login.css';
+import '../Login.css';
 import { toast } from "react-toastify"
 export default function login() {
     const [mode, setMode] = useState('login');
