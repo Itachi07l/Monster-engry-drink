@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { toast } from "react-toastify"
-const API_URL = "http://localhost:3000/auth";
+const API_URL = "https://monster-engry-drink.onrender.com/auth";
 
 const api = axios.create({
   baseURL: API_URL,
