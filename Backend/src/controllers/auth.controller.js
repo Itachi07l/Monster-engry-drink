@@ -125,7 +125,7 @@ async function googleAuth(req, res) {
         });
         await sendEmail(req.user.emails[0].value, "Welcome to Our App", "Thank you for signing up! We're excited to have you on board.");
 
-        res.redirect("http://localhost:5173/");
+        res.redirect("https://monster-engry-drink-1.onrender.com/");
         // res.status(200).json({ message: "Google authentication successful" });
     } catch (error) {
         res.status(500).json({ message: "Something went wrong", error: error.message });
