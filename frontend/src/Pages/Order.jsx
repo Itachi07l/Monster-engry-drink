@@ -17,7 +17,7 @@ import {
 import { Link } from "react-router-dom";
 
 const api = axios.create({
-  baseURL: "http://localhost:3000/auth",
+  baseURL: "https://monster-engry-drink.onrender.com/auth",
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
