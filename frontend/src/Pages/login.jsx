@@ -86,7 +86,7 @@ export default function login() {
         setMessage('');
         setBusy(true);
 
-        window.location.href = "http://localhost:3000/auth/google";
+        window.location.href = "https://monster-engry-drink.onrender.com/auth/google";
     };
 
     async function logout() {
