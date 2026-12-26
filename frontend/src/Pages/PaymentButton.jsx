@@ -2,7 +2,7 @@ import axios from "axios";
 function PaymentButton({ findProduct }) {
   const handlePayment = async () => {
     try {
-      const { data: order } = await axios.post("http://localhost:3000/payments/create-order");
+      const { data: order } = await axios.post("https://monster-engry-drink.onrender.com/payments/create-order");
       const options = {
         key: "rzp_test_UGeu42aYm5OykD", // from .env (frontend can use only key_id)
         amount: order.amount,
@@ -21,7 +21,7 @@ function PaymentButton({ findProduct }) {
 
             axios
               .post(
-                "http://localhost:3000/auth/order",
+                "https://monster-engry-drink.onrender.com/auth/order",
                 {
                   imageUrl: findProduct.imageUrl,
                   name: findProduct.name,
