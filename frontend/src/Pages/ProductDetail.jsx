@@ -72,7 +72,7 @@ export default function ProductDetail() {
   const addToCart = async (product) => {
     try {
       const { data } = await axios.post(
-        "http://localhost:3000/auth/addtocart",
+        "https://monster-engry-drink.onrender.com/auth/addtocart",
         {
           product
         },
