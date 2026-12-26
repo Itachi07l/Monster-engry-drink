@@ -13,7 +13,7 @@ const { Strategy: GoogleStrategy } = require('passport-google-oauth20');
 connectDB();
 app.use(cookieParser());
 app.use(cors({
-    origin: 'http://localhost:5173',
+    origin: 'https://monster-engry-drink-1.onrender.com',
     credentials: true,
     allowedHeaders: ["token","Authorization","content-type"]
 }));
