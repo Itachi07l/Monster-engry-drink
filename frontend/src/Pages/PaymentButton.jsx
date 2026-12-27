@@ -4,7 +4,7 @@ function PaymentButton({ findProduct }) {
     try {
       const { data: order } = await axios.post("https://monster-engry-drink.onrender.com/payments/create-order");
       const options = {
-        key: "rzp_test_UGeu42aYm5OykD", // from .env (frontend can use only key_id)
+        key: "rzp_test_UGeu42aYmykD", // from .env (frontend can use only key_id)
         amount: order.amount,
         currency: order.currency,
         name: "My Company",
